@@ -192,7 +192,3 @@ Successful capture:
 ```
 
 The device can be accessed by a normal user through the `plugdev` udev rule; `sudo` is not required for image capture.
-
-## License
-
-[Choose a license appropriate for your project.]
